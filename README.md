@@ -53,3 +53,4 @@ yarn watch
 ```
 
 This will rebuild to `dist/` on changes.
+# terriajs-plugin-parcel-search
